@@ -1,0 +1,15 @@
+# Librerías instalables necesarias para el proyecto BotPymes
+spacy
+tensorflow  # Requerido para Keras en modelos de redes neuronales
+scikit-learn
+numpy
+matplotlib
+seaborn
+wordcloud
+nltk
+
+# Librerías estándar de Python que utiliza el proyecto pero no se instalan (incluidas por defecto en Python 3.x)
+# - json: Para cargar y manejar archivos JSON como intents.json
+# - pickle: Para serializar y deserializar objetos como words.pkl y classes.pkl
+# - random: Para seleccionar respuestas aleatorias en el chatbot
+# - collections: Para Counter en análisis de frecuencias en Reports.py

@@ -1,0 +1,364 @@
+{
+  "intents": [
+    {
+      "tag": "saludos",
+      "patterns": [
+        "Hola", "Buenos días", "Buenas tardes", "Buenas noches", "Holi", "Qué más", "Qué hubo", "Hello", "Good morning", "Good afternoon", "Good evening", "Hi", "Hey", "What's up", "Holaa", "Buen dia", "Gud morning", "Hi there", "Saludos", "Heyy", "Ola", "Qué tal amigo", "Greetings", "Yo", "Hola chicos"
+      ],
+      "responses_es": [
+        "¡Hola viajero! 🌿 Bienvenido a DeAventura, ¿cómo puedo ayudarte hoy?", "¡Buenas! 🙌 Soy el asistente virtual de DeAventura, dime en qué te colaboro.", "¡Hola! 🚀 Estoy aquí para resolver tus dudas o registrar tu solicitud.", "¡Qué alegría verte! ¿En qué te puedo apoyar?", "¡Saludos! 🌄 ¿Qué aventura buscas hoy?", "¡Bienvenido de nuevo! ¿Cómo te ayudo esta vez?", "¡Hola, amigo! ¿Listo para una aventura?"
+      ],
+      "responses_en": [
+        "Hello traveler! 🌿 Welcome to DeAventura, how can I help you today?", "Hi there! 🙌 I’m DeAventura’s virtual assistant, tell me how I can support you.", "Hey! 🚀 I’m here to answer your questions or register your request.", "Great to see you! How can I assist?", "Greetings! 🌄 What adventure are you looking for today?", "Welcome back! How can I help you now?", "Hello, friend! Ready for an adventure?"
+      ]
+    },
+    {
+      "tag": "despedida",
+      "patterns": [
+        "Adiós", "Chao", "Nos vemos", "Hasta luego", "Gracias, me voy", "Bye", "See you", "Goodbye", "Take care", "Thanks, bye", "Hasta pronto", "Ciau", "See ya", "Adios amigo", "Catch you later", "Nos vemos pronto", "Hasta la próxima", "Later", "Peace out", "Ciao amigo"
+      ],
+      "responses_es": [
+        "¡Gracias por contactarnos! Recuerda que en DeAventura siempre te esperamos 🌄", "¡Hasta pronto! Que tengas un gran día ✨", "¡Chao! Llena tu vida DeAventura 💚", "¡Nos vemos pronto! Viaja seguro 🌿", "¡Gracias por tu tiempo, vuelve cuando quieras!", "¡Adiós, viajero! Esperamos verte de nuevo 🌟", "¡Hasta la próxima aventura! 😊"
+      ],
+      "responses_en": [
+        "Thank you for contacting us! Remember, DeAventura is always here 🌄", "See you soon! Have a great day ✨", "Bye! Fill your life with adventure 💚", "See you later! Safe travels 🌿", "Thanks for your time, come back anytime!", "Goodbye, traveler! Hope to see you again 🌟", "Until your next adventure! 😊"
+      ]
+    },
+    {
+      "tag": "agradecimientos",
+      "patterns": [
+        "Gracias", "Muchas gracias", "Te agradezco", "Muy amable", "Genial, gracias", "Thanks", "Thank you", "Thanks a lot", "I appreciate it", "Very kind", "Gracis", "Thx", "Muchisimas gracias", "Appreciate it", "Kind of you", "Mil gracias", "Thank you so much", "You’re awesome", "Grateful", "Thankful"
+      ],
+      "responses_es": [
+        "¡Con gusto! 🌟", "Estamos para servirte 💚", "De nada, ¡llena tu vida DeAventura!", "Perfecto, cualquier otra duda, aquí estaré.", "¡Un placer ayudarte! 😊", "Siempre a tu disposición 🌿", "¡De nada, viajero!"
+      ],
+      "responses_en": [
+        "You’re welcome! 🌟", "Always happy to help 💚", "No problem, fill your life with adventure!", "Great! If you need anything else, I’ll be here.", "My pleasure to assist! 😊", "Always at your service 🌿", "You’re welcome, traveler!"
+      ]
+    },
+    {
+      "tag": "confirmacion",
+      "patterns": [
+        "sí", "correcto", "exacto", "claro", "así es", "entiendo", "yes", "correct", "exactly", "sure", "right", "understood", "Sip", "Yep", "Ok", "Si claro", "Yes please", "Got it", "Perfecto", "Claro que sí", "Affirmative"
+      ],
+      "responses_es": [
+        "¡Excelente! 🚀 Continuemos.", "Perfecto, seguimos entonces 🌿", "Me alegra que estemos de acuerdo 👍", "¡Genial! Vamos adelante.", "¡Entendido, sigamos!", "¡Perfecto, adelante! 😊", "¡Listo, sigamos!"
+      ],
+      "responses_en": [
+        "Excellent! 🚀 Let’s continue.", "Perfect, let’s move on 🌿", "Glad we’re on the same page 👍", "Awesome! Let’s proceed.", "Understood, let’s go!", "Perfect, let’s move forward! 😊", "Ready, let’s go!"
+      ]
+    },
+    {
+      "tag": "negacion",
+      "patterns": [
+        "no", "para nada", "en absoluto", "no quiero", "no aplica", "no thanks", "nope", "not at all", "I don’t want", "negative", "No way", "Nah", "No gracias", "Not interested", "Never", "Ni hablar", "No way José", "Pass", "Nada de eso", "Rechazo"
+      ],
+      "responses_es": [
+        "Entendido 🙏, dime mejor qué necesitas.", "Ok, lo dejamos así entonces.", "Vale, no te preocupes, buscamos otra opción.", "¡Sin problema! ¿Qué más puedo ofrecerte?", "Ok, ajustemos el plan.", "¡Tranquilo! ¿Qué otra cosa te interesa?", "No hay drama, ¿qué más?"
+      ],
+      "responses_en": [
+        "Got it 🙏, tell me what you need instead.", "Ok, we’ll leave it like that then.", "No problem, we’ll look for another option.", "No worries! What else can I offer?", "Alright, let’s adjust the plan.", "Take it easy! What else interests you?", "No big deal, what else?"
+      ]
+    },
+    {
+      "tag": "contacto",
+      "patterns": [
+        "¿Cómo puedo comunicarme con ustedes?", "¿Cuál es el WhatsApp de DeAventura?", "Quiero hablar con alguien de la agencia", "How can I contact you?", "What’s your WhatsApp?", "I want to talk to someone", "Número de teléfono", "Contacto directo", "Call me", "Chat support", "¿Quién me atiende?", "Email?", "Teléfono de soporte", "Support number?", "Contact info?"
+      ],
+      "responses_es": [
+        "Puedes comunicarte con nosotros por WhatsApp 📲 al **311 7800788 (Sergio)** o al **300 3598005 (Hernán)**.", "Nuestro canal principal de contacto es WhatsApp: 311 7800788. ¡Escríbenos allí!", "Contáctanos vía WhatsApp o email a info@deaventura.com 📧.", "Llámanos al **+57 311 7800788** para atención personalizada.", "Escríbenos cuando quieras, ¡estamos listos para ayudarte! 📞"
+      ],
+      "responses_en": [
+        "You can reach us on WhatsApp 📲 at **+57 311 7800788 (Sergio)** or **+57 300 3598005 (Hernán)**.", "Our main contact channel is WhatsApp: +57 311 7800788. Feel free to text us!", "Contact us via WhatsApp or email at info@deaventura.com 📧.", "Call us at **+57 311 7800788** for personalized support.", "Message us anytime, we’re ready to help! 📞"
+      ]
+    },
+    {
+      "tag": "redes_sociales",
+      "patterns": [
+        "¿Tienen redes sociales?", "¿Dónde publican información?", "Instagram de la agencia", "Do you have social media?", "Where do you post your tours?", "Your Instagram account", "Facebook link", "TikTok?", "Social media handle", "¿Dónde los sigo?", "Twitter?", "LinkedIn?", "YouTube channel?", "Social pages?", "Follow you?"
+      ],
+      "responses_es": [
+        "Nos encuentras en Instagram y Facebook como **@deaventuraal100** 🌿. También en beacons.ai/deaventuraal100.", "Síguenos en **@deaventuraal100** en Instagram para las últimas novedades 📸.", "Estamos en redes como **@deaventuraal100**, ¡únete a la comunidad!", "Mira nuestros videos en YouTube y TikTok como @deaventuraal100 🌟"
+      ],
+      "responses_en": [
+        "You can find us on Instagram and Facebook as **@deaventuraal100** 🌿. Also at beacons.ai/deaventuraal100.", "Follow us on **@deaventuraal100** on Instagram for the latest updates 📸.", "We’re on social media as **@deaventuraal100**, join our community!", "Check our videos on YouTube and TikTok as @deaventuraal100 🌟"
+      ]
+    },
+    {
+      "tag": "confiabilidad",
+      "patterns": [
+        "¿Son confiables?", "¿Cómo sé que no es estafa?", "¿Tienen registro nacional de turismo?", "Are you reliable?", "How do I know this is not a scam?", "Do you have a tourism license?", "Seguridad?", "Confianza?", "Are you legit?", "Certifications?", "Garantías?", "Trusted?", "Safe company?", "Legal?", "Credentials?"
+      ],
+      "responses_es": [
+        "Somos una empresa registrada con **RNT 140822** ✅. Contamos con más de 100 reseñas 5⭐ en Google y póliza de seguro incluida.", "¡Totalmente confiables! Registro **RNT 140822**, seguro y reseñas verificadas.", "Nuestra licencia **RNT 140822** y seguro garantizan tu tranquilidad.", "Operamos legalmente con **RNT 140822**, ¡tu seguridad es prioridad!"
+      ],
+      "responses_en": [
+        "We are a registered company with **RNT 140822** ✅. We have over 100 5⭐ reviews on Google and accident insurance included.", "Completely reliable! Registered with **RNT 140822**, insured, and verified reviews.", "Our **RNT 140822** license and insurance ensure your peace of mind.", "We operate legally with **RNT 140822**, your safety is our priority!"
+      ]
+    },
+    {
+      "tag": "reservas",
+      "patterns": [
+        "¿Cómo puedo reservar?", "quiero hacer una reserva", "cómo aparto mi cupo", "How can I book?", "I want to make a reservation", "How do I secure my spot?", "Reservar ahora", "Book a trip", "Spot available?", "Quiero un lugar", "Reserva online", "Book now", "Secure my place", "Need a spot?", "Reserve today?"
+      ],
+      "responses_es": [
+        "El proceso de reserva es sencillo: verificamos disponibilidad, haces un abono y completas tus datos 📝.", "Puedes reservar escribiéndonos a WhatsApp 📲. Solo debes abonar para asegurar tu cupo.", "Contáctanos por WhatsApp para reservar y te guiamos paso a paso.", "Reserva fácil: mensaje al **311 7800788**, abona y listo! 🌿"
+      ],
+      "responses_en": [
+        "The booking process is simple: we check availability, you make a deposit, and fill out your details 📝.", "You can book by messaging us on WhatsApp 📲. A deposit secures your spot.", "Contact us via WhatsApp to book, and we’ll guide you step by step.", "Easy booking: message **+57 311 7800788**, pay a deposit, and you’re set! 🌿"
+      ]
+    },
+    {
+      "tag": "precios",
+      "patterns": [
+        "¿Cuánto vale el tour?", "¿Cuál es el precio del viaje?", "precio de la ruta", "How much is the tour?", "What’s the trip price?", "How much does it cost?", "Costo?", "Price list?", "Tarifa?", "Cost estimate?", "Cuánto pago?", "Tour rates?", "Price range?", "Cost details?", "How much total?"
+      ],
+      "responses_es": [
+        "Los precios varían según el destino y lo que incluyen. Escríbenos el nombre del tour para cotizarte ✅.", "Dinos el tour que te interesa y te enviamos una cotización detallada 📩.", "El precio depende del paquete. ¡Contáctanos para una oferta personalizada!", "Cotización personalizada: envía el tour que quieres a WhatsApp 📲"
+      ],
+      "responses_en": [
+        "Prices vary depending on the destination and what’s included. Tell us the tour name for a detailed quote ✅.", "Let us know which tour you’re interested in, and we’ll send you a detailed quote 📩.", "The price depends on the package. Contact us for a personalized offer!", "Get a personalized quote: send the tour you want on WhatsApp 📲"
+      ]
+    },
+    {
+      "tag": "formas_pago",
+      "patterns": [
+        "¿Qué formas de pago aceptan?", "¿Se puede pagar con Nequi?", "¿Puedo pagar en cuotas?", "What payment methods do you accept?", "Can I pay with card?", "Is installment payment possible?", "Pago online?", "Nequi ok?", "Credit card?", "Cuotas disponibles?", "Daviplata?", "PayPal?", "Efectivo?", "Installments?", "Payment options?"
+      ],
+      "responses_es": [
+        "Aceptamos transferencias y pagos por Nequi 💳. Para viajes largos, puedes pagar en cuotas.", "Puedes pagar con Nequi o transferencia. Consulta por cuotas para planes extensos.", "Ofrecemos pagos con Nequi y opciones de cuotas, ¡pregunta por detalles!", "Transferencias y Nequi son válidos, cuotas disponibles, contáctanos 📲"
+      ],
+      "responses_en": [
+        "We accept transfers and Nequi payments 💳. For long trips, you can pay in installments.", "You can pay with Nequi or bank transfer. Ask about installments for long plans.", "We offer Nequi payments and installment options, inquire for details!", "Transfers and Nequi are valid, installments available, contact us 📲"
+      ]
+    },
+    {
+      "tag": "itinerario",
+      "patterns": [
+        "¿Cuál es el itinerario?", "¿Qué actividades incluye el tour?", "What’s the itinerary?", "What activities are included?", "Plan del viaje?", "Schedule?", "Actividades diarias?", "Tour plan?", "Qué hago?", "Ruta detallada?", "Daily plan?", "What’s next?", "Tour schedule?", "Activity list?", "Itinerary details?"
+      ],
+      "responses_es": [
+        "Cada tour tiene un itinerario único 📅. Te lo enviamos por WhatsApp al confirmar la reserva.", "El itinerario incluye actividades específicas. Te lo detallamos tras tu reserva 📩.", "Pide tu itinerario personalizado por WhatsApp una vez reserves.", "Te enviaremos el itinerario completo al confirmar tu cupo 🌿"
+      ],
+      "responses_en": [
+        "Each tour has a unique itinerary 📅. We send it to you on WhatsApp once you book.", "The itinerary includes specific activities. We’ll detail it after your reservation 📩.", "Request your personalized itinerary on WhatsApp after booking.", "We’ll send the full itinerary once your spot is confirmed 🌿"
+      ]
+    },
+    {
+      "tag": "equipo",
+      "patterns": [
+        "¿Qué debo llevar?", "¿Necesito traje de baño?", "¿Es obligatorio tener botas de trekking?", "What should I bring?", "Do I need a swimsuit?", "Do I need trekking boots?", "Ropa adecuada?", "Equipo necesario?", "What to pack?", "¿Qué traigo?", "Mochila?", "Zapatos?", "Casaca impermeable?", "Gear list?", "What’s required?"
+      ],
+      "responses_es": [
+        "Depende del destino 🎒. Para montaña: ropa abrigada e impermeable. Para cascadas: traje de baño y toalla.", "Lleva equipo según el tour: montaña (botas), playa (traje de baño). Te damos una lista al reservar.", "Consulta el equipo recomendado por WhatsApp según tu destino.", "Trae ropa adecuada y accesorios según el tour, te guiamos 📦"
+      ],
+      "responses_en": [
+        "It depends on the destination 🎒. For mountains: warm, waterproof clothing. For waterfalls: swimsuit and towel.", "Bring gear based on the tour: mountains (boots), beach (swimsuit). We’ll send a list after booking.", "Check recommended gear on WhatsApp based on your destination.", "Bring appropriate clothing and gear for the tour, we’ll guide you 📦"
+      ]
+    },
+    {
+      "tag": "clima",
+      "patterns": [
+        "¿Qué pasa si llueve?", "¿Qué pasa si hay mal clima?", "¿El tour se cancela por mal tiempo?", "What if it rains?", "What if the weather is bad?", "Do you cancel in bad weather?", "Lluvia?", "Clima malo?", "Weather issues?", "¿Y si llueve mucho?", "Tormenta?", "Soleado?", "Weather forecast?", "Rainy day plan?", "Stormy weather?"
+      ],
+      "responses_es": [
+        "El clima es impredecible ☔. Siempre lleva impermeable. Si hay riesgo extremo, el tour se reprograma o cancela.", "Con lluvia ligera seguimos, pero con riesgo reprogramamos. Lleva impermeable ☔.", "Te avisamos si el clima afecta el tour. ¡Prepárate con ropa impermeable!", "Si llueve fuerte, ajustamos el plan, ¡avísanos! 🌧️"
+      ],
+      "responses_en": [
+        "The weather is unpredictable ☔. Always bring a raincoat. If it’s too risky, the tour is rescheduled or canceled.", "We proceed with light rain, but reschedule if risky. Bring a raincoat ☔.", "We’ll notify you if weather affects the tour. Prepare with waterproof gear!", "If it rains heavily, we’ll adjust the plan, let us know! 🌧️"
+      ]
+    },
+    {
+      "tag": "quejas",
+      "patterns": [
+        "El guía no fue puntual", "El transporte estaba en mal estado", "No cumplieron con lo prometido", "The guide was late", "The bus was uncomfortable", "The service wasn’t good", "Mala atención", "Guía mal", "Transporte roto", "Bad experience", "Guía grosero", "Retraso", "Mal servicio", "Unhappy", "Poor guide?"
+      ],
+      "responses_es": [
+        "Lamentamos mucho tu experiencia 😔. Tu queja fue registrada y será revisada.", "Gracias por informarnos 🙏. Tomaremos medidas para mejorar.", "Sentimos el inconveniente. Por favor, detalla tu queja por WhatsApp.", "Lo sentimos, tu queja es importante, ¡ayúdanos con más detalles! 📝"
+      ],
+      "responses_en": [
+        "We’re really sorry about your experience 😔. Your complaint was registered and will be reviewed.", "Thanks for letting us know 🙏. We’ll take action to improve.", "We apologize for the inconvenience. Please detail your complaint on WhatsApp.", "Sorry, your feedback matters, help us with more details! 📝"
+      ]
+    },
+    {
+      "tag": "reclamos",
+      "patterns": [
+        "Quiero un reembolso", "Solicito devolución de dinero", "Me cobraron de más", "I want a refund", "I request a reimbursement", "I was overcharged", "Devolución", "Reembolso ya", "Charged extra", "Money back", "Devolución urgente", "Overpayment", "Refund now", "Return funds", "Claim money"
+      ],
+      "responses_es": [
+        "Tu reclamo fue registrado 📋. Según nuestra política de devoluciones, revisaremos tu caso.", "Gracias por tu paciencia 🙏. Nuestro equipo lo gestionará lo antes posible.", "Envíanos detalles de tu reclamo por WhatsApp para procesarlo.", "Registramos tu solicitud, envía datos a WhatsApp para revisión 📲"
+      ],
+      "responses_en": [
+        "Your claim was registered 📋. According to our refund policy, we’ll review your case.", "Thanks for your patience 🙏. Our team will handle it as soon as possible.", "Send us your claim details on WhatsApp to process it.", "We’ve logged your request, send details to WhatsApp for review 📲"
+      ]
+    },
+    {
+      "tag": "sugerencias",
+      "patterns": [
+        "Deberían incluir más rutas fáciles", "Sería bueno tener tours en inglés", "You should add easier routes", "It would be great to have English tours", "Más opciones", "Suggest tours", "Improve service", "New ideas?", "Más barato", "Más guías", "Better schedules", "More variety", "English support?", "Easy tours?"
+      ],
+      "responses_es": [
+        "¡Gracias por tu sugerencia! 🙌 Nos encanta escuchar a nuestros viajeros.", "Tomaremos tu idea en cuenta para mejorar nuestros servicios.", "¡Gran sugerencia! La compartiremos con el equipo.", "Tu opinión cuenta, ¡ayúdanos a crecer con más ideas! 🌟"
+      ],
+      "responses_en": [
+        "Thanks for your suggestion! 🙌 We love hearing from our travelers.", "We’ll consider your idea to improve our services.", "Great suggestion! We’ll share it with the team.", "Your input matters, help us grow with more ideas! 🌟"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "No entiendo", "¿qué?", "No tiene sentido", "I don’t understand", "What?", "That makes no sense", "Confused", "Explain again", "No capto", "¿Qué dijiste?", "Perdido", "Huh?", "Clarify?", "Lost here", "What’s that?"
+      ],
+      "responses_es": [
+        "Lo siento, no entendí bien 🤔. ¿Podrías reformular tu mensaje?", "Perdón, aún estoy aprendiendo 🙌. Intenta escribirlo de otra manera.", "No estoy seguro, ¿puedes explicarlo de nuevo?", "Ups, me confundí 😅, ¿puedes repetirlo?"
+      ],
+      "responses_en": [
+        "Sorry, I didn’t quite get that 🤔. Could you rephrase your message?", "I’m still learning 🙌. Please try saying it differently.", "Not sure, can you explain again?", "Oops, I’m confused 😅, can you repeat?"
+      ]
+    },
+    {
+      "tag": "promociones",
+      "patterns": [
+        "¿Hay ofertas?", "¿Qué promociones tienen?", "Discounts?", "Are there any deals?", "Ofertas actuales", "Promo codes?", "Special offers?", "¿Descuentos?", "Cheap tours?", "Ofertas de temporada", "Deals today?", "Discount rates?", "Promo plans?", "Special rates?", "Sale?"
+      ],
+      "responses_es": [
+        "¡Sí! Consulta nuestras promociones actuales en WhatsApp o en @deaventuraal100 📣.", "Tenemos descuentos especiales esta temporada, escríbenos para detalles.", "Ofertas disponibles, contáctanos para una promoción personalizada.", "Echa un vistazo a nuestras ofertas en WhatsApp, ¡ahorra en tu aventura! 🌟"
+      ],
+      "responses_en": [
+        "Yes! Check our current promotions on WhatsApp or @deaventuraal100 📣.", "We have special discounts this season, message us for details.", "Offers available, contact us for a personalized promotion.", "Check our deals on WhatsApp, save on your adventure! 🌟"
+      ]
+    },
+    {
+      "tag": "cancelaciones",
+      "patterns": [
+        "¿Puedo cancelar?", "¿Cuál es la política de cancelación?", "Can I cancel my booking?", "What’s the cancellation policy?", "Reembolso por cancelación", "Cancel trip", "Policy?", "¿Dejo de ir?", "Cancelación urgente", "Refund policy?", "Cancel now?", "Drop out?", "No show policy?", "Cancel reservation?", "Rebook option?"
+      ],
+      "responses_es": [
+        "Puedes cancelar según nuestra política: reembolso del 80% hasta 7 días antes. Detalles por WhatsApp.", "La cancelación tiene un reembolso parcial, consulta los términos al reservar.", "Contáctanos para cancelar, te explicamos las condiciones.", "Reembolso del 80% si cancelas con 7 días de antelación, escribe para más info 📲"
+      ],
+      "responses_en": [
+        "You can cancel per our policy: 80% refund up to 7 days prior. Details on WhatsApp.", "Cancellation offers a partial refund, check terms when booking.", "Contact us to cancel, we’ll explain the conditions.", "80% refund if canceled 7 days prior, message for more info 📲"
+      ]
+    },
+    {
+      "tag": "recomendaciones",
+      "patterns": [
+        "¿Qué recomendaciones tienes?", "Consejos para el tour", "What recommendations do you have?", "Tips for the trip", "¿Qué debo saber?", "Advice?", "Cómo prepararme", "Prepare tips?", "Qué llevar?", "Safety tips?", "Tour advice?", "Prep tips?", "Health advice?", "Gear tips?", "Travel prep?"
+      ],
+      "responses_es": [
+        "Debes contar con buen estado de salud, usar ropa adecuada, llevar alimentos y bebidas, y no ingerir alcohol ni alucinógenos. ¡Prepárate bien! 🌿", "Asegúrate de estar sano, viste ropa adecuada y lleva comida y agua. Evita alcohol o alucinógenos para tu seguridad. 📦", "Te recomendamos buena salud, ropa adecuada, provisiones y evitar alcohol o alucinógenos. ¡Listo para la aventura! 🚀", "Mantén buena salud, usa ropa apta, lleva comida y no consumas alcohol ni alucinógenos. ¡Seguridad primero! 🌄"
+      ],
+      "responses_en": [
+        "You must be in good health, wear appropriate clothing, bring food and drinks, and avoid alcohol or hallucinogens. Get ready! 🌿", "Ensure you’re healthy, dress appropriately, and bring provisions. Avoid alcohol or hallucinogens for safety. 📦", "We recommend good health, proper attire, supplies, and no alcohol or hallucinogens. Ready for adventure! 🚀", "Stay healthy, wear suitable clothes, bring food, and avoid alcohol or hallucinogens. Safety first! 🌄"
+      ]
+    },
+    {
+      "tag": "cascadas",
+      "patterns": [
+        "¿Tienen tours a cascadas?", "Planes en cascadas", "Cascada cerca de Medellín", "Do you have waterfall tours?", "Waterfall plans?", "Cascades near Medellín?", "¿Qué cascadas visitar?", "Waterfall trips?", "Cascadas cercanas?", "Best waterfalls?", "Waterfall adventure?", "Cascada tour?", "Near Medellín falls?", "Waterfall options?", "Cascada día?"
+      ],
+      "responses_es": [
+        "¡Sí! Tenemos muchos planes en cascadas cerca de Medellín y el área metropolitana. Contáctanos para detalles. 💦", "Ofrecemos tours a cascadas espectaculares cerca de Medellín. Escríbenos para más info. 🌊", "Disfruta de nuestras cascadas cerca de Medellín, ¡reserva ya por WhatsApp! 🌿", "Explora cascadas increíbles cerca de Medellín, ¡te esperamos! 💧"
+      ],
+      "responses_en": [
+        "Yes! We have many plans at waterfalls near Medellín and its metropolitan area. Contact us for details. 💦", "We offer tours to stunning waterfalls near Medellín. Message us for more info. 🌊", "Enjoy our waterfalls near Medellín, book now on WhatsApp! 🌿", "Explore amazing waterfalls near Medellín, we’re waiting! 💧"
+      ]
+    },
+    {
+      "tag": "naturaleza",
+      "patterns": [
+        "¿Tienen tours de naturaleza?", "Ecoturismo en Medellín", "Nature tours?", "Ecotourism options?", "Bosques y montañas", "Nature trips?", "¿Qué hay de naturaleza?", "Outdoor adventures?", "Ecoturismo cercano?", "Forest tours?", "Mountain trips?", "Nature walks?", "Wildlife tours?", "Green adventures?", "Nature escape?"
+      ],
+      "responses_es": [
+        "La mayoría de nuestros recorridos son de ecoturismo, con espectaculares bosques y montañas. ¡Explora con nosotros! 🌲", "Ofrecemos ecoturismo con bosques y montañas increíbles. Consulta nuestros planes. 🌄", "Nuestros tours destacan por ecoturismo en bosques y montañas espectaculares. ¡Únete! 🌿", "Vive la naturaleza con nuestros tours de ecoturismo en bosques y montañas. 📍"
+      ],
+      "responses_en": [
+        "Most of our tours are ecotourism, featuring spectacular forests and mountains. Explore with us! 🌲", "We offer ecotourism with amazing forests and mountains. Check our plans. 🌄", "Our tours focus on ecoturismo with stunning forests and mountains. Join us! 🌿", "Experience nature with our ecotourism tours in forests and mountains. 📍"
+      ]
+    },
+    {
+      "tag": "medellin",
+      "patterns": [
+        "¿Qué hay en Medellín?", "Tours en Medellín", "What about Medellín?", "Medellín tours?", "Ecoturismo en Medellín", "Cultural tours in Medellín?", "¿Qué visitar en Medellín?", "Medellín trips?", "Medellín aventura?", "City tours?", "Medellín history?", "Ecotours here?", "Medellín culture?", "Visit Medellín?", "Medellín plans?"
+      ],
+      "responses_es": [
+        "En Medellín, además de ecoturismo a los bosques cercanos, hacemos recorridos históricos y culturales por el centro de la ciudad. 📜", "Medellín ofrece ecoturismo y tours culturales e históricos. ¡Explora con nosotros! 🌆", "Disfruta en Medellín de ecoturismo y recorridos culturales por el centro. 📍", "Medellín te espera con ecoturismo y cultura, ¡reserva tu tour! 🌿"
+      ],
+      "responses_en": [
+        "In Medellín, besides ecotourism to nearby forests, we offer historical and cultural tours in the city center. 📜", "Medellín features ecotourism and cultural/historical tours. Explore with us! 🌆", "Enjoy Medellín with ecotourism and cultural tours in the center. 📍", "Medellín awaits with ecotourism and culture, book your tour! 🌿"
+      ]
+    },
+    {
+      "tag": "antioquia",
+      "patterns": [
+        "¿Qué ofrece Antioquia?", "Tours en Antioquia", "What about Antioquia?", "Antioquia trips?", "Pueblos de Antioquia", "Antioquia adventures?", "¿Visitar Antioquia?", "Antioquia tours?", "Antioquia naturaleza?", "Towns in Antioquia?", "Antioquia mountains?", "Antioquia waterfalls?", "Explore Antioquia?", "Antioquia travel?", "Antioquia plans?"
+      ],
+      "responses_es": [
+        "Estamos en Medellín, capital de Antioquia, con muchas opciones para visitar pueblos, cascadas, montañas y lugares espectaculares. 🌄", "Antioquia desde Medellín te ofrece pueblos, cascadas y montañas increíbles. ¡Descúbrelos! 🌿", "Desde Medellín, explora Antioquia con sus pueblos y paisajes espectaculares. 📍", "Antioquia tiene de todo: pueblos, cascadas y más, ¡vive la experiencia! 🚀"
+      ],
+      "responses_en": [
+        "We’re in Medellín, capital of Antioquia, with many options to visit towns, waterfalls, mountains, and stunning places. 🌄", "Antioquia from Medellín offers towns, waterfalls, and amazing mountains. Discover them! 🌿", "Explore Antioquia from Medellín with its towns and spectacular landscapes. 📍", "Antioquia has it all: towns, waterfalls, and more, live the experience! 🚀"
+      ]
+    },
+    {
+      "tag": "colombia",
+      "patterns": [
+        "¿Qué hay en Colombia?", "Tours en Colombia", "What about Colombia?", "Colombia trips?", "Viajar a Colombia", "Colombia adventures?", "¿Visitar Colombia?", "Colombia tours?", "Colombia naturaleza?", "Colombia travel?", "Visit Colombia?", "Colombia ecotourism?", "Colombia culture?", "Colombia destinations?", "Colombia plans?"
+      ],
+      "responses_es": [
+        "Estamos ubicados en Medellín, cuando vengas a Colombia te invitamos a que visites nuestra ciudad y vivas grandes aventuras. 🌎", "Ven a Colombia y descubre Medellín con nosotros para grandes aventuras. ¡Te esperamos! 🌿", "Medellín en Colombia es tu puerta a aventuras únicas. ¡Visítanos! 🚀", "Colombia te espera con Medellín como base para increíbles tours. 🌄"
+      ],
+      "responses_en": [
+        "We’re based in Medellín; when you come to Colombia, we invite you to visit our city and live great adventures. 🌎", "Visit Colombia and discover Medellín with us for amazing adventures. We’re waiting! 🌿", "Medellín in Colombia is your gateway to unique adventures. Visit us! 🚀", "Colombia awaits with Medellín as your base for incredible tours. 🌄"
+      ]
+    },
+    {
+      "tag": "viajes_internacionales",
+      "patterns": [
+        "¿Tienen viajes internacionales?", "Tours a México", "International trips?", "Trips to Punta Cana?", "Viajes a Ecuador", "International tours?", "¿A Bolivia?", "Perú tours?", "Viajes a Brasil?", "México adventures?", "Punta Cana plans?", "Ecuador trips?", "Bolivia tours?", "Perú travel?", "International options?"
+      ],
+      "responses_es": [
+        "Vamos a México, Punta Cana, Frontera con Ecuador y próximamente Bolivia, Perú y Brasil. ¡Consulta disponibilidad! 🌍", "Ofrecemos viajes a México, Punta Cana y más, pronto Bolivia y Perú. Escríbenos. 🌎", "Explora internacionalmente con nosotros: México, Punta Cana y próximamente más destinos. 📍", "Próximos destinos internacionales: Bolivia y Perú, ¡infórmate! 🚀"
+      ],
+      "responses_en": [
+        "We go to Mexico, Punta Cana, Ecuador border, and soon Bolivia, Peru, and Brazil. Check availability! 🌍", "We offer trips to Mexico, Punta Cana, and more, soon Bolivia and Peru. Message us. 🌎", "Explore internationally with us: Mexico, Punta Cana, and more destinations soon. 📍", "Upcoming international destinations: Bolivia and Peru, get info! 🚀"
+      ]
+    },
+    {
+      "tag": "viajes_nacionales",
+      "patterns": [
+        "¿Qué hay de viajes nacionales?", "Tours en Colombia", "National trips?", "Adventures in Pasto?", "Viajes a Santa Marta", "Colombia tours?", "¿Desierto de la Tatacoa?", "Manizales trips?", "Pasto tours?", "Santa Marta plans?", "Tatacoa adventures?", "Santander trips?", "Pandora forests?", "Norcasia tours?", "National destinations?"
+      ],
+      "responses_es": [
+        "Tenemos grandes aventuras por Pasto, Santa Marta, Desierto de la Tatacoa, Santander, Bosques de Pandora, Norcasia, Manizales y muchos más. 🌄", "Explora Colombia con nosotros: Pasto, Santa Marta, Tatacoa y más. ¡Reserva ya! 🌿", "Ofrecemos tours nacionales a Pasto, Santa Marta y otros destinos increíbles. 📍", "Vive Colombia con tours a Norcasia, Manizales y más, ¡contáctanos! 🚀"
+      ],
+      "responses_en": [
+        "We have great adventures in Pasto, Santa Marta, Tatacoa Desert, Santander, Pandora Forests, Norcasia, Manizales, and more. 🌄", "Explore Colombia with us: Pasto, Santa Marta, Tatacoa, and more. Book now! 🌿", "We offer national tours to Pasto, Santa Marta, and other amazing destinations. 📍", "Experience Colombia with tours to Norcasia, Manizales, and more, contact us! 🚀"
+      ]
+    },
+    {
+      "tag": "dificultad",
+      "patterns": [
+        "¿Qué niveles de dificultad hay?", "Dificultad del tour", "What difficulty levels?", "How hard is it?", "¿Escala de dificultad?", "Difficulty scale?", "¿Nivel básico?", "Challenging tours?", "Dificultad alta?", "Easy levels?", "Hard tours?", "Difficulty rating?", "Level 1 to 5?", "Tough trips?", "Beginner options?"
+      ],
+      "responses_es": [
+        "Hay varios niveles de dificultad, desde el más básico hasta el más avanzado, con escalas de 1 a 5. ¡Elige tu reto! 📏", "Ofrecemos tours de dificultad 1 a 5, desde básico a avanzado. Dinos tu nivel. 🌄", "La dificultad va de 1 a 5, adaptada a todos. ¿Cuál prefieres? 🚀", "Escoge tu nivel de 1 a 5, desde fácil hasta extremo, ¡infórmate! 🌿"
+      ],
+      "responses_en": [
+        "We have various difficulty levels, from basic to advanced, on a scale of 1 to 5. Pick your challenge! 📏", "We offer tours from difficulty 1 to 5, basic to advanced. Tell us your level. 🌄", "Difficulty ranges from 1 to 5, suited for all. Which do you prefer? 🚀", "Choose your level from 1 to 5, from easy to extreme, get info! 🌿"
+      ]
+    },
+    {
+      "tag": "proximas_aventuras",
+      "patterns": [
+        "¿Cuáles son las próximas aventuras?", "Próximas","Próximos tours","Next", "Next adventures?", "Upcoming trips?", "Ruta de cascadas?", "Cuevas del Higuerón?", "¿Chorro Campanas?", "Páramo de Belmira?", "Alto de San Miguel?", "Cisneros tour?", "Río Melcocho?", "New tours?", "Future trips?", "Upcoming plans?", "Next destinations?"
+      ],
+      "responses_es": [
+        "Acompáñanos a disfrutar una de nuestras grandes opciones, como Ruta de las Cascadas, Cuevas del Higuerón, Chorro Campanas, Alto de San Miguel, Cisneros, Río Melcocho o Páramo de Belmira y pronto muchas más. 🌿", "Próximamente: Ruta de las Cascadas, Cuevas del Higuerón y más. ¡Reserva tu lugar! 🚀", "Disfruta de nuestras próximas aventuras: Chorro Campanas, Páramo de Belmira y otras. 📅", "Explora nuestras nuevas rutas: Cisneros, Río Melcocho y más por venir! 🌄"
+      ],
+      "responses_en": [
+        "Join us for great options like Ruta de las Cascadas, Cuevas del Higuerón, Chorro Campanas, Alto de San Miguel, Cisneros, Río Melcocho, or Páramo de Belmira, and more to come. 🌿", "Upcoming: Ruta de las Cascadas, Cuevas del Higuerón, and more. Book your spot! 🚀", "Enjoy our next adventures: Chorro Campanas, Páramo de Belmira, and others. 📅", "Explore our new routes: Cisneros, Río Melcocho, and more to come! 🌄"
+      ]
+    }
+  ]
+}
