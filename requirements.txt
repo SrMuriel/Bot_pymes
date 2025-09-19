@@ -8,6 +8,18 @@ seaborn
 wordcloud
 nltk
 
+#IMPORTANTE:
+#Descargar recursos adicionales de NLTK (ejecutar en un script Python después de instalar NLTK)
+# import nltk   
+# nltk.download('punkt')
+# nltk.download('wordnet')
+
+#IMPORTANTE
+# Descargar modelos de lenguaje de spaCy (ejecutar en la terminal después de instalar spaCy)
+#python -m spacy download en_core_web_sm
+#python -m spacy download es_core_news_sm
+
+
 # Librerías estándar de Python que utiliza el proyecto pero no se instalan (incluidas por defecto en Python 3.x)
 # - json: Para cargar y manejar archivos JSON como intents.json
 # - pickle: Para serializar y deserializar objetos como words.pkl y classes.pkl
